@@ -3616,6 +3616,10 @@ body:has(.logo-principal) .header{padding-top:24px;}
    ENTRADAS INDIVIDUALES — NOMBRE DEL AUTOR ENTRE DOS LÍNEAS
    ============================================================ */
 
+.blog-entry-head:not(:has(.blog-name)) .blog-entry-title{
+  text-align:center !important;
+}
+
 .blog-entry-head:not(:has(.blog-name)) .blog-author {
   display: flex !important;
   flex-direction: column !important;
