@@ -312,6 +312,43 @@
 
 }
 
+/* ============================================================
+   CARRUSEL PRINCIPAL — INICIO
+   ============================================================ */
+
+.index-main-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 5;
+  margin: 0 0 30px;
+  overflow: hidden;
+  background: var(--beige);
+}
+
+.index-main-banner .banner-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.index-main-banner .banner-slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* MÓVIL */
+@media (max-width: 700px) {
+  .index-main-banner {
+    aspect-ratio: 16 / 7;
+    margin-bottom: 24px;
+  }
+}
+   
 </style>
 </head>
 <body>
@@ -343,6 +380,32 @@
 <div class="page-wrap" id="pageWrap">
 <main class="page" id="page">
 <div class="banner-space"></div>
+<!-- ============================================================
+     CARRUSEL PRINCIPAL — INICIO
+     CAMBIA ÚNICAMENTE LOS NOMBRES DE LAS IMÁGENES
+     ============================================================ -->
+
+<div class="index-main-banner">
+
+  <img
+    src="imagenes/banner.png"
+    alt="Banner principal de Delirio"
+    class="banner-slide active"
+  />
+
+  <img
+    src="imagenes/banner-02.png"
+    alt="Banner de Delirio"
+    class="banner-slide"
+  />
+
+  <img
+    src="imagenes/banner-03.png"
+    alt="Banner de Delirio"
+    class="banner-slide"
+  />
+
+</div>
 <!-- ============================================================
      CONTENIDO
      ============================================================ -->
@@ -649,5 +712,32 @@
 </main>
 </div>
 <script src="delirio.js"></script>
+<script>
+/* ============================================================
+   CARRUSEL AUTOMÁTICO — 3 IMÁGENES
+   ============================================================ */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const slides = document.querySelectorAll(
+    ".index-main-banner .banner-slide"
+  );
+
+  let currentSlide = 0;
+
+  if (slides.length <= 1) return;
+
+  setInterval(function () {
+
+    slides[currentSlide].classList.remove("active");
+
+    currentSlide = (currentSlide + 1) % slides.length;
+
+    slides[currentSlide].classList.add("active");
+
+  }, 7000);
+
+});
+</script>
 </body>
 </html>
