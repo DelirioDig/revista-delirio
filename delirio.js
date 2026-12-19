@@ -169,7 +169,7 @@
 
       sidebar.innerHTML = `
         <a href="revista.html">
-          <img class="sidebar-cover" src="${SIDEBAR.portada}" alt="Portada de agosto">
+          <img class="sidebar-cover" src="${SIDEBAR.portada}" alt="Portada de ed. 5">
         </a>
 
         <a class="sidebox mini-link" href="${SIDEBAR.colaboracion.enlace}">
@@ -589,7 +589,7 @@
     "cine.html":"cine.html",
     "mv.res1.html":"cine.html",
     "revista.html":"revista.html",
-    "ed5.html":"revista.html"
+    "ed5.html":"revista.html",
     "ed4.html":"revista.html"
   };
 
