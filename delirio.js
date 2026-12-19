@@ -96,7 +96,7 @@
      ============================================================ */
 
   const SIDEBAR = {
-    portada: "imagenes/PORTADA-OTO.png",
+    portada: "imagenes/PORTADA-FINDE.png",
     colaboracion: {
       titulo: "Desorden mental y una pizca de creatividad",
       autor: "Santiago Riojas",
@@ -133,8 +133,8 @@
      ============================================================ */
 
   const MINI = {
-    portada: "imagenes/PORTADA-OTO.png",
-    edicion: "OTOÑO 2026",
+    portada: "imagenes/PORTADA-FINDE.png",
+    edicion: "FIN DE AÑO 2026",
     colaboracion: {
       titulo: "Desorden mental y una pizca de creatividad",
       autor: "Santiago Riojas",
@@ -588,7 +588,9 @@
     "et.cuento1.html":"narrativa.html",
     "cine.html":"cine.html",
     "mv.res1.html":"cine.html",
-    "revista.html":"revista.html"
+    "revista.html":"revista.html",
+    "ed5.html":"revista.html"
+    "ed4.html":"revista.html"
   };
 
   const activeSection=sectionByFile[currentFile];
