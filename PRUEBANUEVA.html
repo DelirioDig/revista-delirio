@@ -1,0 +1,671 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+
+<title>"Me hablo de ti", por David H. | Aviario | Delirio</title>
+
+<!-- VISTA PREVIA AL COMPARTIR -->
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="Me hablo de ti"/>
+<meta property="og:description" content="«Me hablo de ti», por David Paredes Hernández, en Delirio | Blog"/>
+<meta property="og:image" content="https://deliriodig.github.io/revista-delirio/imagenes/vistap-david.png"/>
+<meta property="og:url" content="https://deliriodig.github.io/revista-delirio/DH_06.html"/>
+<meta property="og:site_name" content="Delirio"/>
+
+<link href="delirio.css" rel="stylesheet"/>
+
+<style>
+
+/* =====================================================
+   NUEVA ESTRUCTURA DE LA ENTRADA
+   ===================================================== */
+
+/* RUTA DE NAVEGACIÓN */
+
+.article-breadcrumb {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+.article-breadcrumb a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVEGACIÓN Y CONTROLES */
+
+.article-navigation {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  margin-bottom: 35px;
+  box-sizing: border-box;
+}
+
+.article-pager {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+}
+
+.article-pager a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.article-pager a:hover {
+  color: #c14e59;
+}
+
+/* CONTROLES DE FUENTE */
+
+.font-tools {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.font-tools button {
+  cursor: pointer;
+}
+
+/* IDENTIDAD DEL BLOG */
+
+.article-blog-name {
+  width: 100%;
+  font-family: 'Noto Serif', serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+  padding: 0 0 9px;
+  border-bottom: 1px solid #111;
+  box-sizing: border-box;
+}
+
+/* TÍTULO */
+
+.article-title {
+  width: 100%;
+  font-family: 'Noto Serif', serif;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  margin: 20px 0 22px;
+}
+
+/* FOTOGRAFÍA */
+
+.article-photograph {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 500 / 317;
+  margin: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.article-photograph img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* PIE DE FOTOGRAFÍA */
+
+.article-photo-caption {
+  width: 100%;
+  max-width: 500px;
+  margin: 7px 0 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 9px;
+  line-height: 1.45;
+  font-weight: 400;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+/* AUTOR: FORMATO SÁNDWICH */
+
+.article-author {
+  width: 100%;
+  display: block;
+  margin: 28px 0 25px;
+  padding: 9px 0;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  box-sizing: border-box;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* TEXTO DEL ARTÍCULO */
+
+.article-text {
+  font-family: 'Crimson Pro', serif;
+  font-weight: 400;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+  .article-navigation {
+    gap: 8px;
+    margin-top: 24px;
+    margin-bottom: 28px;
+  }
+
+  .article-pager {
+    gap: 10px;
+    font-size: 9px;
+  }
+
+  .font-tools {
+    gap: 5px;
+    font-size: 9px;
+  }
+
+  .article-blog-name {
+    font-size: 15px;
+  }
+
+  .article-title {
+    font-size: 23px;
+  }
+
+  .article-photo-caption {
+    font-size: 9px;
+  }
+
+  .article-author {
+    font-size: 11px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =====================================================
+    BANNER SUPERIOR
+    ===================================================== -->
+
+<header id="top-banner">
+
+  <button aria-label="Menú" class="banner-menu" id="menuButton">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <a href="index.html">
+    <img
+      alt="Delirio"
+      class="banner-logo"
+      src="imagenes/LOGOSINFONDO.png"/>
+  </a>
+
+  <a class="edicion" href="revista.html">
+    EDICIÓN<br/>ACTUAL
+  </a>
+
+  <button
+    aria-label="Buscar"
+    class="lupa-banner"
+    id="bannerSearch">
+  </button>
+
+</header>
+
+
+<!-- =====================================================
+    MENÚ
+    ===================================================== -->
+
+<div class="menu-panel" id="menuPanel">
+
+  <button class="menu-close" id="menuClose">×</button>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a class="active" href="blog.html">Blog</a>
+    <a href="revista.html">Revista</a>
+    <a href="poesia.html">Poesía</a>
+    <a href="cine.html">Cine</a>
+    <a href="narrativa.html">Narrativa</a>
+  </nav>
+
+</div>
+
+
+<!-- =====================================================
+    PÁGINA
+    ===================================================== -->
+
+<div class="page-wrap" id="pageWrap">
+
+  <main class="page" id="page">
+
+    <div class="banner-space"></div>
+
+
+    <!-- =================================================
+        BANNER DE SECCIÓN
+        ================================================= -->
+
+    <section class="header">
+
+      <div class="section-heading">
+        BLOG
+      </div>
+
+      <div class="main-line"></div>
+
+    </section>
+
+
+    <!-- =================================================
+        CONTENIDO
+        ================================================= -->
+
+    <section class="content">
+
+      <div class="article-main">
+
+
+        <!-- =================================================
+            RUTA DE NAVEGACIÓN
+            ================================================= -->
+
+        <div class="article-breadcrumb">
+
+          <a href="index.html">INICIO</a> /
+          <a href="blog.html">BLOG</a> /
+          <a href="A-David-H.html">AVIARIO</a>
+
+        </div>
+
+
+        <!-- =================================================
+            NAVEGACIÓN ENTRE ENTRADAS Y TAMAÑO DE FUENTE
+            MODIFICAR LOS ENLACES AQUÍ
+            ================================================= -->
+
+        <div class="article-navigation">
+
+          <div class="article-pager">
+
+            <a href="DH_05.html">
+              &lt; ANTERIOR
+            </a>
+
+            <a href="DH_07.html">
+              SIGUIENTE &gt;
+            </a>
+
+          </div>
+
+          <div class="font-tools">
+
+            TAMAÑO DE LA FUENTE
+
+            <button id="fontPlus" type="button">
+              A +
+            </button>
+
+            <button id="fontMinus" type="button">
+              A −
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+            NOMBRE DEL BLOG
+            ================================================= -->
+
+        <div class="article-blog-name">
+          Aviario
+        </div>
+
+
+        <!-- =================================================
+            TÍTULO DE LA ENTRADA
+            ================================================= -->
+
+        <h1 class="article-title">
+          Me hablo de ti
+        </h1>
+
+
+        <!-- =================================================
+            FOTOGRAFÍA PRINCIPAL
+            MODIFICAR LA RUTA DE LA IMAGEN AQUÍ
+            ================================================= -->
+
+        <figure class="article-photograph">
+
+          <img
+            src="imagenes/NOMBRE-DE-IMAGEN.png"
+            alt="Fotografía de la entrada Me hablo de ti"/>
+
+        </figure>
+
+
+        <!-- =================================================
+            PIE DE FOTOGRAFÍA
+            TEXTO EDITABLE
+            SE PUEDE UTILIZAR <b> PARA NEGRITAS
+            ================================================= -->
+
+        <div class="article-photo-caption">
+
+          Texto del pie de fotografía. Puedes utilizar <b>negritas</b> cuando lo necesites.
+
+        </div>
+
+
+        <!-- =================================================
+            AUTOR
+            FORMATO SÁNDWICH ENTRE DOS LÍNEAS
+            ================================================= -->
+
+        <div class="article-author">
+          DAVID PAREDES HERNÁNDEZ
+        </div>
+
+
+        <!-- =================================================
+            TEXTO DEL ARTÍCULO
+            ================================================= -->
+
+        <div class="article-text" id="articleText">
+
+          <p>Más que una carta, quise comenzar este texto con el fin de explicarte lo que pasa cuando no estás. Después de verte tres días seguidos, en el tiempo libre, en medio del aire nocturno, antes de las actividades diarias, hoy te extraño. Te buscan mis brazos, no tengo a donde huir si algo me sale mal o si siento que me asfixio, no puedo correr a ti porque hoy no estás. Espero verte muy pronto, que estos días sean fugaces. Haré mil cosas en cada uno de ellos para que su paso sea rápido, para que pronto llegue enero.</p>
+
+          <p>No ha sido mucho lo que hice hoy, solo me hizo falta conversar contigo, buscar en mi mente la mejor y la peor de mis ocurrencias para externártelas. Me hizo falta caminar. Me hiciste sonreír por nuestros mensajes de texto, pero yo prefiero la sonrisa de cuando me ves. Prefiero acordar la hora y el lugar de encuentro en vez de revisar el calendario para tener el número certero de cuánto falta para vernos.</p>
+
+          <p>Me comienzo a hablar de ti cuando despierto, porque espero ansioso tu mensaje, solo así el día puede comenzar de la mejor manera. Solo así puedo restarle fuerza a los rayos del sol que me hostigan, o a la cantidad de gente en las calles que me abruma. Se me olvida todo cuando te tengo reposando en la mente. Cuando me imagino viéndote, cuando casi puedo palparte. Sin mentir te digo que así me pasó recientemente: en uno de los momentos en donde lo que más quería era tenerte cerca de mí, cerré los ojos y extendí los brazos, te imaginé frente a mí, y comencé a trazar tus labios, tus ojos, coloqué tus pestañas una a una, quise que tus brazos estuvieran sujetando mi cintura, que me estrujaras, que me tuvieses encadenado a ti.</p>
+
+          <p>Me sigo hablando de ti cada que hace frío, añoro la calidez que me das cuando estoy contigo. Cuando siento que te asfixio con mi extrema cercanía, debo confesártelo. Lamento que mi contacto sea casi dramático, que me den ganas de despegarme de ti por nada, solo pasa que te siento como a un hogar, eres como el silencio que me causa paz, y me contradigo, ya que es tu risa el sonido que más me agrada, por lo que no puedo odiar por completo todos los ruidos. Cuando estoy contigo no hay contaminación auditiva, escucho cada una de tus palabras y después me doy la libertad de verte como un bobo que ve por primera vez al mar y se impacta con sus olas. Te presto mis piernas para construir las playas más eternas.</p>
+
+          <p>Sabiendo que te fascina el color amarillo, no puedo dejar de asociar ese color contigo. Voy a pintarme todo, a vestirme todo, a transformarme todo de amarillo para así un día encantarte.</p>
+
+          <p>Para diagnosticar qué tan loco estoy, hay que fijarse también en que me hablo de ti incluso cuando estoy contigo, me hablo y nos hablamos mediante un lenguaje que apenas vamos formando, un lenguaje que solo tú y yo podemos entender, uno de dos, de miradas, de besos besos besos, un lenguaje en donde yo priorizo que sea lícita mi intensidad, tanto la interior como la que le otorgo al contacto que pongo en marcha contigo. Me seguiré hablando de ti mientras no estás y en tanto asimilo que tendré que seguir imaginándote cerca. Por ahora, tecleo en la computadora, aunque en la mañana ya comencé una libreta donde registraré como tu ausencia me tortura.</p>
+
+        </div>
+
+
+        <!-- =================================================
+            PARTE INFERIOR / COMENTARIOS
+            ================================================= -->
+
+        <div class="article-bottom">
+
+          <div class="published">
+            PUBLICADO EN: AVIARIO
+          </div>
+
+          <div class="comment-title">
+            ENVÍA TU COMENTARIO
+          </div>
+
+          <form
+            action="https://docs.google.com/forms/d/e/1FAIpQLSeMNX7KTML9MsixoY3QrBPomTmGatKV57sDGl9AI_BZfVkrxg/formResponse"
+            class="comment-form"
+            method="POST"
+            onsubmit="enviado()"
+            target="hidden_iframe">
+
+            <input
+              name="entry.1345473048"
+              placeholder="NOMBRE"
+              required=""/>
+
+            <input
+              name="entry.317864113"
+              placeholder="TEXTO O SECCIÓN"
+              required=""
+              value="Me hablo de ti, por David H."/>
+
+            <textarea
+              name="entry.1265058972"
+              placeholder="COMENTARIO"
+              required="">
+            </textarea>
+
+            <button type="submit">
+              PUBLICAR
+            </button>
+
+          </form>
+
+          <iframe
+            name="hidden_iframe"
+            style="display:none">
+          </iframe>
+
+          <p class="status" id="mensaje"></p>
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+          COLUMNA MINI
+          CONSERVAR ESTRUCTURA PARA DELIRIO.JS
+          ================================================= -->
+
+      <aside class="mini">
+
+        <img
+          alt="Portada de agosto"
+          class="cover"
+          src="imagenes/PORTADA-AGO.png"/>
+
+        <h3 class="mini-title">
+          AGOSTO 2026
+        </h3>
+
+
+        <!-- MINI 1 -->
+
+        <a class="mini-box mini-link" href="SR_01.html">
+
+          <h3>
+            COLABORACIÓN
+          </h3>
+
+          <p>
+            <span class="star">★</span>
+            Desorden mental y una pizca de creatividad
+          </p>
+
+          <div class="mini-author">
+            Santiago Riojas
+          </div>
+
+        </a>
+
+
+        <!-- INSTAGRAM -->
+
+        <a
+          class="instagram"
+          href="https://www.instagram.com/delirio_revista"
+          rel="noopener"
+          target="_blank">
+
+          <strong>
+            Delirio
+          </strong>
+
+          <span>
+            EN INSTAGRAM
+          </span>
+
+          <span>
+            @Delirio_revista
+          </span>
+
+        </a>
+
+
+        <!-- MINI 2 -->
+
+        <a class="mini-box mini-link" href="NR_01.html">
+
+          <h3>
+            <em>Birdie</em>
+          </h3>
+
+          <p>
+            Si vuelves, si me buscas, si regresas, no importa cuando, ni como,
+            dime donde, que solo quiero eso. Yo dejaré que me encuentres.
+            Casi no le tengo miedo a nada; pero nunca dejar de sentir esto
+            me tiene aterrada. Sé que mereces el amor que yo te ofrezco,
+            pero yo, no merezco el fallido intento de amor que te agradezco;
+            aún así vuelve, que siento que me ahogo.
+          </p>
+
+          <div class="mini-author">
+            Natalia Regnier
+          </div>
+
+        </a>
+
+
+        <!-- ANUNCIO -->
+
+        <div class="ad">
+          ANUNCIO
+        </div>
+
+
+        <!-- CUMPLEAÑOS / CONTADOR -->
+
+        <div class="birthday">
+
+          <div class="day">
+            +100
+          </div>
+
+          <div class="month">
+            DÍAS
+          </div>
+
+          <div class="name">
+            DELIRIO
+          </div>
+
+          <small>
+            REVISTA<br/>
+            DIGITAL
+          </small>
+
+        </div>
+
+
+        <!-- ACCESOS -->
+
+        <div class="mini-access">
+
+          <a href="autores.html">
+            AUTORES
+          </a>
+
+        </div>
+
+      </aside>
+
+    </section>
+
+
+    <!-- =================================================
+        FOOTER
+        ================================================= -->
+
+    <footer class="footer">
+
+      <div class="footer-instagram">
+        ◎
+      </div>
+
+      <div class="footer-links">
+
+        <a href="blog.html">
+          Blog
+        </a>
+
+        <a href="revista.html">
+          Revista
+        </a>
+
+        <a href="poesia.html">
+          Poesía
+        </a>
+
+      </div>
+
+      <img
+        alt="Delirio"
+        class="footer-logo"
+        src="imagenes/LOGOSINFONDO.png"/>
+
+      <div class="footer-text">
+        Revista mensual digital para sentir y crear mientras se documenta la vida.<br/>
+        Creada en abril de 2026.
+      </div>
+
+    </footer>
+
+  </main>
+
+</div>
+
+
+<!-- =====================================================
+    JAVASCRIPT GLOBAL
+    ===================================================== -->
+
+<script src="delirio.js"></script>
+
+</body>
+</html>
